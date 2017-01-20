@@ -80,5 +80,6 @@ To know when the payment has completed, implement the following methods in your 
 
 For using SDK in test mode you need to follow the below mentioned steps.
 
-        params.test = PUMEnvironmentTest
+        self.params.environment = PUMEnvironmentTest;
+
 Send the SURL/FURL, MerchantId and key accordingly for test and live mode.
