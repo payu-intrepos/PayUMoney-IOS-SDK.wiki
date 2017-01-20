@@ -7,9 +7,14 @@ Import umbrella header file into the View Controller from where you to initiate 
 
         #import <PayUmoney_SDK/PayUmoney_SDK.h>
 
+Please identify your checkout View Controller and add below property 
+
+        @property(nonatomic,strong) PUMRequestParams * params;
+
+
 To start the payment process, you need to create an object of type ‘PUMRequestParams’
 
-        self.params = [[PUMRequestParams alloc] init];
+        self.params = [PUMRequestParams sharedParams];
 
 Set the mandatory properties of ‘params’ object
 
