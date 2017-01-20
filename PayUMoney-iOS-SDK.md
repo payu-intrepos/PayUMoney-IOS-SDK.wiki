@@ -70,7 +70,8 @@ To know when the payment has completed, implement the following methods in your 
         }
         -(void)transactinCanceledByUser {    
         }
-USING SDK IN TEST MODE
+
+<b> USING SDK IN TEST MODE </b>
 
 For using SDK in test mode you need to follow the below mentioned steps.
 
