@@ -84,3 +84,17 @@ For using SDK in test mode you need to follow the below mentioned steps.
         self.params.environment = PUMEnvironmentTest;
 
 Send the SURL/FURL, MerchantId and key accordingly for test and live mode.
+
+### **Important Note**
+
+Apple has started complaining if app contains simulator architectures during distribution. There is a quick fix to this issue.
+Be careful though as after doing following steps, you will not be able to run app on simulator. Do it just before deploying the app on Testflight/App-store
+
+Go inside the PayUmoney_SDK.framework folder of your project from terminal.
+Run following commands: <br>
+`lipo -remove i386 PayUmoney_SDK -o PayUmoney_SDK` <br>
+`lipo -remove x86_64 PayUmoney_SDK -o PayUmoney_SDK`
+
+Now the binary is thinned
+
+We know the solution is not very elegant. We are making a script which should automate this process for merchants.
