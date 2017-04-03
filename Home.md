@@ -2,7 +2,8 @@
 
 Drag and drop the ‘PayUmoney_SDK.framework’ into your project
 
-In your target’s general settings, make sure you have entry ‘PayUmoney_SDK.framework’ in Embedded Binaries and ‘Linked Frameworks and Libraries’
+In your target’s general settings, make sure you have entry ‘PayUmoney_SDK.framework’ in Embedded Binaries and ‘Linked Frameworks and Libraries’.
+
 Import umbrella header file into the View Controller from where you to initiate the payment
 
         #import <PayUmoney_SDK/PayUmoney_SDK.h>
