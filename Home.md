@@ -39,11 +39,6 @@ Set below params as per your requirement
         self.params.udf3 = @"";
         self.params.udf4 = @"";
         self.params.udf5 = @"";
-        self.params.udf6 = @"";
-        self.params.udf7 = @"";
-        self.params.udf8 = @"";
-        self.params.udf9 = @"";
-        self.params.udf10 = @"";
 
 get hash from your server
         self.params.hashValue = @“hash from server”;
