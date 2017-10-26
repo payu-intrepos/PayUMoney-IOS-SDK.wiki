@@ -1,3 +1,7 @@
+# Important Note
+The documentation below is applicable for version 2.0.2.
+For integrating latest version on PayUmoney or PnP, please contact techsupport@payumoney.com
+
 ## **Technical Integration**
 
 Drag and drop the ‘PayUmoney_SDK.framework’ into your project
